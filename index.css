@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.UPP {
+  background-color: rgb(77, 62, 152);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.UPP img {
+  max-height: 50px;
+}
+
+.UPP ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.UPP ul li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+content ul{
+color: white;
+}
+
+.UPP ul li {
+  margin: 0;
+}
+
+.nav1-button {
+  width: 120px;
+  height: 40px;
+  background-color: rgb(152, 77, 62);
+  border-radius: 8px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: rgb(77, 62, 152);
+  padding: 10px;
+}
+
+footer ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+}
+
+footer ul li {
+  margin: 0 10px;
+}
+
+footer ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Style for the section with image and text */
+.image-text-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background-color: #ffffff;
+  flex: 1; /* To make the section fill the remaining space */
+}
+
+.image-text-container .content {
+  width: 50%;
+  padding: 20px;
+}
+
+.image-text-container h1 {
+  font-size: 4em; /* Larger font size for title */
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.image-text-container h2 {
+  font-size: 2.5em; /* Larger font size for title */
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.image-text-container p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.image-text-container .more-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: rgb(152, 77, 62);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.image-text-container .feature-image {
+  width: 45%; /* Adjust image width */
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover; /* Ensure the image maintains its aspect ratio */
+}

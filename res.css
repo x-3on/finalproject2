@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.UPP {
+  background-color: rgb(77, 62, 152);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.UPP img {
+  max-height: 50px;
+}
+
+.UPP ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.UPP ul li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.UPP ul li {
+  margin: 0;
+}
+
+.nav1-button {
+  width: 120px;
+  height: 40px;
+  background-color: rgb(152, 77, 62);
+  border-radius: 8px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: rgb(77, 62, 152);
+  padding: 10px;
+}
+
+footer ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+}
+
+footer ul li {
+  margin: 0 10px;
+}
+
+footer ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Style for the section with cards */
+.event-cards-container {
+  padding: 50px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.event-cards-container h1 {
+  font-size: 3.5em;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  position: relative;
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card p {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.card-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(152, 77, 62);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.card-btn:hover {
+  background-color: rgb(122, 62, 50);
+}
